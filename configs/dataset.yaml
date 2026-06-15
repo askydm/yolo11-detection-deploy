@@ -1,0 +1,8 @@
+path: D:/asfnhbaiodsuhf/yolo11-detection-deploy/data
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: person
+  1: hat

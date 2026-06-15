@@ -1,0 +1,31 @@
+﻿{
+  "dataset": {
+    "train_images": 5457,
+    "val_images": 607,
+    "test_images": 1517,
+    "test_objects": 24436,
+    "classes": ["person", "hat"]
+  },
+  "training": {
+    "model": "YOLO11m",
+    "epochs": 100,
+    "imgsz": 800,
+    "batch": 32,
+    "best_mAP50_epoch": 54,
+    "best_mAP50": 0.96635,
+    "best_mAP50_95_epoch": 62,
+    "best_mAP50_95": 0.64378
+  },
+  "test_metrics": {
+    "all": {"precision": 0.932, "recall": 0.924, "mAP50": 0.958, "mAP50_95": 0.633},
+    "person": {"precision": 0.942, "recall": 0.934, "mAP50": 0.966, "mAP50_95": 0.524},
+    "hat": {"precision": 0.922, "recall": 0.915, "mAP50": 0.950, "mAP50_95": 0.742}
+  },
+  "onnxruntime_cuda": {
+    "provider": "CUDAExecutionProvider",
+    "test_images": 1517,
+    "avg_inference_ms_per_image": 15.568,
+    "total_detections": 24763,
+    "class_counts": {"hat": 1890, "person": 22873}
+  }
+}

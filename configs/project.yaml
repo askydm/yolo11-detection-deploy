@@ -1,0 +1,23 @@
+project_name: yolo11-detection-deploy
+task: safety_helmet_object_detection
+
+model:
+  train_model: yolo11m.pt
+  deploy_pt: weights/best.pt
+  deploy_onnx: weights/best.onnx
+
+train:
+  imgsz: 800
+  epochs: 100
+  batch: 32
+  device: 0
+  workers: 4
+
+classes:
+  - person
+  - hat
+
+deployment:
+  backend: onnxruntime
+  provider: CUDAExecutionProvider
+  api: FastAPI

@@ -1,0 +1,55 @@
+{
+  "voc_root": "D:\\asfnhbaiodsuhf\\yolo11-detection-deploy\\VOC2028",
+  "output_root": "D:\\asfnhbaiodsuhf\\yolo11-detection-deploy\\data",
+  "classes": {
+    "person": 0,
+    "hat": 1
+  },
+  "splits": {
+    "train": {
+      "items": 5457,
+      "images": 5457,
+      "labels": 5457,
+      "objects": 86200,
+      "fallback_xml": 0,
+      "missing_image": 0,
+      "missing_xml": 0,
+      "invalid_box": 0,
+      "unknown_class": {},
+      "class_counts": {
+        "hat": 6422,
+        "person": 79778
+      }
+    },
+    "val": {
+      "items": 607,
+      "images": 607,
+      "labels": 607,
+      "objects": 9925,
+      "fallback_xml": 0,
+      "missing_image": 0,
+      "missing_xml": 0,
+      "invalid_box": 0,
+      "unknown_class": {},
+      "class_counts": {
+        "hat": 747,
+        "person": 9178
+      }
+    },
+    "test": {
+      "items": 1517,
+      "images": 1517,
+      "labels": 1517,
+      "objects": 24436,
+      "fallback_xml": 0,
+      "missing_image": 0,
+      "missing_xml": 0,
+      "invalid_box": 0,
+      "unknown_class": {},
+      "class_counts": {
+        "hat": 1878,
+        "person": 22558
+      }
+    }
+  }
+}
